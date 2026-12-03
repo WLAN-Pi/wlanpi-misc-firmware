@@ -1,3 +1,11 @@
+wlanpi-misc-firmware (1.0.22) trixie; urgency=medium
+
+  * Add copyright file entries for ath12k, rt*.bin, mt7601u.bin and
+    mt7650.bin
+  * Add Morse Micro mm81x firmware
+
+ -- Josh Schmelzle <josh@joshschmelzle.com>  Thu, 03 Dec 2026 01:13:59 -0500
+
 wlanpi-misc-firmware (1.0.21) trixie; urgency=medium
 
   * Add MediaTek MT7927 (Filogic 380) Wi-Fi 7 firmware from linux-firmware
